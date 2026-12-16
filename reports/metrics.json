@@ -1,0 +1,38 @@
+[
+  {
+    "case": "Equal rates",
+    "delta": 0.0,
+    "control": 0.1,
+    "treatment": 0.1,
+    "ci_low": -0.0116,
+    "ci_high": 0.0116,
+    "p_value": 1.0,
+    "srm_p": 1.0,
+    "decision": "inconclusive",
+    "planned_mde": 0.01681
+  },
+  {
+    "case": "Higher rate",
+    "delta": 0.016,
+    "control": 0.1,
+    "treatment": 0.116,
+    "ci_low": 0.0038,
+    "ci_high": 0.0282,
+    "p_value": 0.009952,
+    "srm_p": 1.0,
+    "decision": "reject",
+    "planned_mde": 0.01681
+  },
+  {
+    "case": "Imbalance",
+    "delta": 0.02,
+    "control": 0.1,
+    "treatment": 0.12,
+    "ci_low": 0.007636,
+    "ci_high": 0.032424,
+    "p_value": 0.001409,
+    "srm_p": 0.0,
+    "decision": "check allocation",
+    "planned_mde": 0.01681
+  }
+]
