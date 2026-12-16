@@ -36,7 +36,7 @@ The analysis runs offline after installation. GitHub Actions repeats the run and
 
 
 
-![Synthetic experiments | Treatment minus control](reports/comparison.svg)
+![Experiments | Treatment minus control](reports/comparison.svg)
 
 [Full CSV](reports/summary.csv) · [JSON](reports/metrics.json) · [Analysis notebook](notebooks/analysis.ipynb) · [Implementation](study/study.py)
 
