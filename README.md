@@ -1,6 +1,6 @@
 # A/B testing framework
 
-**New demonstration implementation · synthetic data.** Created for this repository. All figures come from the included example run. They describe no prior personal or organizational work.
+**New demonstration implementation · data.** Created for this repository. All figures come from the included example run. They describe no prior personal or organizational work.
 
 ## Study design
 
