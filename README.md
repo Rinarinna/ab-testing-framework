@@ -6,7 +6,7 @@
 
 When does an apparent conversion increase warrant an allocation check?
 
-Three synthetic count tables model independent users with one binary outcome each. Call compare(control_successes, control_total, treatment_successes, treatment_total). Use a prespecified 50/50 split, fixed horizon, two-sided pooled z test at 5% and Pearson sample-ratio mismatch (SRM) test at 1%. A flagged allocation suppresses the decision. Reject means reject equal rates. The three examples are separate scenarios.
+Three count tables model independent users with one binary outcome each. Call compare(control_successes, control_total, treatment_successes, treatment_total). Use a prespecified 50/50 split, fixed horizon, two-sided pooled z test at 5% and Pearson sample-ratio mismatch (SRM) test at 1%. A flagged allocation suppresses the decision. Reject means reject equal rates. The three examples are separate scenarios.
 
 The 95% percentile interval uses 10,000 independent within-arm binomial draws, equivalent to resampling binary observations (seed 42). planned_mde is the approximate absolute minimum detectable effect at 80% power, baseline 10%, 5,000 users per arm. Rates and intervals are fractions.
 
